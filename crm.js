@@ -3,7 +3,7 @@
 
 const FUB_SETTINGS_KEY = "command-center-fub"; // kept out of the backup file on purpose
 const DEFAULT_FUB_URL = "https://www.fromstart2keys.com/api/crm-contact"; // the www domain is primary on Vercel; the bare domain redirects, which breaks the request
-const DEFAULT_REVIEW_URL = "https://fromstart2keys.com/review.html";
+const DEFAULT_REVIEW_URL = "https://fromstart2keys.com/review";
 const REVIEW_STAGES = ["Closed", "Past Client", "Sphere"]; // who to ask first
 
 const CRM_SOURCES = ["Sphere", "Past client", "Open house", "Social media", "Homebuyer class", "Email", "FSBO / Expired", "Cold call", "Door knock", "Referral", "Lender / Partner", "Other"];
