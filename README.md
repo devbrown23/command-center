@@ -69,3 +69,16 @@ Everything you enter is saved in your browser (localStorage), not in this repo, 
 ## Customize
 
 Business names, colors, pipeline stages and default links are in the `BUSINESSES` list at the top of `app.js`.
+
+## Crew tab (bots)
+
+The **Crew** tab runs your bots from the fromstart2keys site (`/api/crew/<bot>`), using the same site link and passcode as CRM settings:
+
+- **Robin**: ask "who do I call today?", get follow-ups written, plan the day. She gets a snapshot of your open contacts, Daily 20 and next 7 days of calendar with each question.
+- **Jinbe**: morning brief (top 3, calls, calendar, score). Emailed every day at 7:30am PT by the site; **Brief me now** runs it any time. Needs cloud sync on.
+- **Sanji**: every website lead gets a first text + email drafted in seconds. Tap 💬 Text / ✉️ Email to open your phone with it filled in, or ➕ Daily 20 to add them.
+- **Nami**: the website chat on fromstart2keys.com (shown to visitors as "FS2K Assistant"). Her leads go to Follow Up Boss like every other form.
+- **Brook**: drafts replies to Instagram DEAL comments and DMs. Nothing is sent until you tap **Send on Instagram**.
+- **Shanks 👑**: Market Pulse carousel at fromstart2keys.com/pulse, ready every Thursday.
+
+Drafts load from the site and are not saved in this app's backups.
