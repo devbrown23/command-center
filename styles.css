@@ -607,3 +607,16 @@ input.next-step { width: 100%; max-width: 420px; margin-top: 4px; font-size: 13p
 }
 .stash-days { flex-basis: 100%; display: flex; flex-wrap: wrap; gap: 10px; }
 .stash-days label { display: inline-flex; align-items: center; gap: 4px; }
+
+/* Crew tab */
+.crew-roster { display: grid; gap: 10px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.crew-mate { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+.crew-mate strong { color: var(--gold); }
+.crew-chat { display: flex; flex-direction: column; gap: 8px; max-height: 420px; overflow-y: auto; margin-bottom: 8px; }
+.crew-msg { white-space: pre-wrap; background: var(--panel-solid); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; max-width: 92%; }
+.crew-msg.me { align-self: flex-end; border-color: var(--gold); }
+.crew-brief { white-space: pre-wrap; font: inherit; margin: 0 0 6px; }
+ul.list li.crew-draft { display: block; }
+li.crew-draft textarea { width: 100%; margin: 6px 0; }
+li.crew-draft .btn-row a.ghost { padding: 4px 10px; font-size: 13px; text-decoration: none; }
+li.crew-done { opacity: 0.55; }

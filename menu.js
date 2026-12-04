@@ -11,6 +11,7 @@
     crm: "Daily 20 conversations, follow-ups, contacts",
     dialer: "Farm list calling, scripts, practice",
     inbox: "Find leads in Gmail, clean up",
+    crew: "Your bots: Robin, Jinbe, Sanji, Nami, Brook, Shanks",
   };
   const items = () => [
     { id: "overview", name: "Overview" },
@@ -19,6 +20,7 @@
     { id: "crm", name: "Daily 20 CRM" },
     { id: "dialer", name: "Dialer" },
     { id: "inbox", name: "Inbox" },
+    { id: "crew", name: "Crew" },
     ...BUSINESSES.map((b) => ({ id: b.id, name: b.name, about: b.subtitle })),
   ];
 

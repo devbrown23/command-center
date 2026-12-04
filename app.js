@@ -204,6 +204,7 @@ function renderTabs() {
     { id: "crm", name: "Daily 20 CRM", color: "#1f6feb" },
     { id: "dialer", name: "Dialer", color: "#3dffa8" },
     { id: "inbox", name: "Inbox", color: "#ff4fd8" },
+    { id: "crew", name: "Crew", color: "#ff2e4d" },
     ...BUSINESSES,
   ];
   // Short labels keep the top bar on one clean line; the full names are in the menu.
@@ -407,7 +408,7 @@ function renderVideos(biz, s, today) {
 }
 
 function render() {
-  if (!["overview", "gameplan", "stash", "crm", "dialer", "inbox"].includes(currentTab) && !BUSINESSES.some((b) => b.id === currentTab)) currentTab = "overview";
+  if (!["overview", "gameplan", "stash", "crm", "dialer", "inbox", "crew"].includes(currentTab) && !BUSINESSES.some((b) => b.id === currentTab)) currentTab = "overview";
   renderTabs();
   document.body.dataset.tab = currentTab;
   const biz = BUSINESSES.find((b) => b.id === currentTab);
@@ -417,6 +418,7 @@ function render() {
   else if (currentTab === "stash") view.innerHTML = renderStash();
   else if (currentTab === "dialer") view.innerHTML = renderDialer();
   else if (currentTab === "inbox") view.innerHTML = renderInbox();
+  else if (currentTab === "crew") view.innerHTML = renderCrew();
   else view.innerHTML = biz ? renderBusiness(biz) : renderOverview();
 }
 
